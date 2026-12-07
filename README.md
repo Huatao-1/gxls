@@ -25,7 +25,8 @@
   <a href="#-同案三轮实测对照">实测对照</a> ·
   <a href="#-5-分钟快速安装与试跑">快速上手</a> ·
   <a href="#-随库脱敏演练用例">演练用例</a> ·
-  <a href="#-roadmap--配套教材">Roadmap</a>
+  <a href="#-roadmap--配套资源">Roadmap</a> ·
+  <a href="#-交流体验与赞赏支持">交流与赞赏</a>
 </p>
 
 </div>
@@ -151,8 +152,7 @@ cd gxls
 
 ```text
 gxls/
-├── assets/
-│   └── gxls-banner.svg
+├── assets/                        # 首页 SVG 横幅与生态/交流/赞赏二维码
 ├── gxls-case-review/              # 民商事催款争议与卷宗梳理 Skill
 │   └── SKILL.md
 ├── contract-fields/               # 跨合同字段抽取与计价口径 Skill
@@ -196,3 +196,32 @@ gxls/
 欢迎律师同行、律所知识管理（KM）团队与 LegalTech 开发者通过 Issue / Pull Request 补充更多实务场景的 `SKILL.md` 与回归测试样例！
 
 本项目基于 [MIT License](LICENSE) 开源。如果这组技能和「不编造、必定位、止于人工复核」的设计思路对你有帮助，欢迎点一个 **Star** ⭐ 支持！
+
+---
+
+## 💬 交流体验与赞赏支持
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="assets/qr-workbuddy.png" width="150" alt="WorkBuddy 法律专家小程序码"/><br/>
+      <strong>WorkBuddy 法律专家</strong><br/>
+      <sub>微信扫码体验「特殊资产与不良债权」实务顾问</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/qr-gx-mp.png" width="150" alt="格祥官方公众号"/><br/>
+      <strong>格祥官方公众号</strong><br/>
+      <sub>获取蓝皮书更新、二期新技能与沙龙动态</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/qr-author.png" width="150" alt="作者微信二维码"/><br/>
+      <strong>加微信 · 交个朋友</strong><br/>
+      <sub>同行交流、实操探讨、欢迎聊聊想法</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/qr-sponsor.png" width="150" alt="微信赞赏支持"/><br/>
+      <strong>赞赏支持作者 ☕</strong><br/>
+      <sub>觉得有帮助的话，欢迎请作者喝杯咖啡</sub>
+    </td>
+  </tr>
+</table>
