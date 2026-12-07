@@ -14,18 +14,18 @@
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2563EB?style=flat-square" alt="License: MIT"/></a>
   <img src="https://img.shields.io/badge/Agent_Skills-Open_Spec-146C5A?style=flat-square" alt="Agent Skills Spec"/>
-  <img src="https://img.shields.io/badge/Legal_Ops-Contracts%20%7C%20Disputes%20%7C%20Compliance-1E3A8A?style=flat-square" alt="Legal Ops Domains"/>
+  <img src="https://img.shields.io/badge/Skills-4_Production_Packs-0F766E?style=flat-square" alt="4 Production Skills"/>
   <img src="https://img.shields.io/badge/Clients-Codex%20%7C%20Claude_Code%20%7C%20WorkBuddy%20%7C%20Cursor-5B3E8C?style=flat-square" alt="Supported Clients"/>
-  <a href="https://agent.gxai.vip"><img src="https://img.shields.io/badge/GXAI_Workspace-agent.gxai.vip-0F766E?style=flat-square" alt="GXAI Workspace"/></a>
+  <a href="llms.txt"><img src="https://img.shields.io/badge/GEO-llms.txt_Ready-7C3AED?style=flat-square" alt="GEO llms.txt"/></a>
+  <a href="https://agent.gxai.vip"><img src="https://img.shields.io/badge/GXAI_Workspace-agent.gxai.vip-1E3A8A?style=flat-square" alt="GXAI Workspace"/></a>
 </p>
 
 <p>
   <a href="#-项目定位">项目定位</a> ·
-  <a href="#-设计理念与工程流水线">工程流水线</a> ·
   <a href="#-行业技能矩阵">技能矩阵</a> ·
   <a href="#-工程基准评测">基准评测</a> ·
   <a href="#-快速部署与使用">快速部署</a> ·
-  <a href="#-行业能力路线图">路线图</a> ·
+  <a href="#-常见问题-faq">FAQ</a> ·
   <a href="#-企业内训与定制合作">企业内训</a> ·
   <a href="#-交流与赞赏支持">交流与赞赏</a>
 </p>
@@ -72,7 +72,8 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | [**`gxls-case-review`**](gxls-case-review/SKILL.md) | 民商事争议梳理、多格式杂乱卷宗初筛（合同/邮件/截图/催款函） | 列出实见与无法辨读项；分离原件记载与单方主张；拆分开票、书面验收与银行流水；缺证标「待核」 | `案件底稿.docx`<br/>`证据时间线.xlsx` |
 | [**`contract-fields`**](contract-fields/SKILL.md) | 批处理跨类合同台账抽取、法务档案结构化建库 | 每轮仅读取指定单份合同；严守总价 / 月薪 / 单次计价口径；缺签署日写「未提供」；草案保留拟议状态 | 统一表头提取表<br/>（含条款与落款出处） |
-| [**`lawyer-content-desk`**](lawyer-content-desk/SKILL.md) | 律所专业品牌建设、高频咨询转多平台普法内容 | 先确认受众与公开边界；彻底剥离真实当事人信息；严禁虚构资历或胜诉承诺；文末附人工审稿栏 | 图文专栏草案<br/>口播脚本（45–60s）与大纲 |
+| [**`lawyer-content-desk`**](lawyer-content-desk/SKILL.md) | 律所专业品牌建设、高频咨询转多平台普法内容（含 SEO/GEO） | 先确认受众与公开边界；彻底剥离真实当事人信息；首段直答 + FAQ 结构；严禁虚构资历或胜诉承诺 | 图文专栏草案<br/>口播脚本（45–60s）与大纲 |
+| [**`legal-seo-geo`**](legal-seo-geo/SKILL.md) | 律所官网、法律 SaaS 与律师个人站的搜索引擎 + AI 问答引用双优化 | 禁编胜率/背书与虚假联系方式；`robots/sitemap/llms.txt` + `JSON-LD` 与页面可见文本严格一致 | 整站审计与部署包<br/>`Schema` / GEO 改写稿 |
 
 <details>
 <summary><b>📖 展开查看：三套技能对应的基准测试用例与验收标准（Benchmarks）</b></summary>
@@ -132,15 +133,15 @@ cd gxls
 <td><strong>OpenAI Codex</strong></td>
 <td>
 复制到全局技能目录：<br/>
-<code>cp -r gxls-case-review contract-fields lawyer-content-desk ~/.codex/skills/</code><br/>
-<small>Windows PowerShell：<code>Copy-Item -Recurse gxls-case-review,contract-fields,lawyer-content-desk "$HOME\.codex\skills\"</code></small>
+<code>cp -r gxls-case-review contract-fields lawyer-content-desk legal-seo-geo ~/.codex/skills/</code><br/>
+<small>Windows PowerShell：<code>Copy-Item -Recurse gxls-case-review,contract-fields,lawyer-content-desk,legal-seo-geo "$HOME\.codex\skills\"</code></small>
 </td>
 </tr>
 <tr>
 <td><strong>Claude Code</strong></td>
 <td>
 复制到 Claude 全局技能目录：<br/>
-<code>cp -r gxls-case-review contract-fields lawyer-content-desk ~/.claude/skills/</code>
+<code>cp -r gxls-case-review contract-fields lawyer-content-desk legal-seo-geo ~/.claude/skills/</code>
 </td>
 </tr>
 <tr>
@@ -167,8 +168,11 @@ gxls/
 │   └── SKILL.md
 ├── contract-fields/               # 跨合同台账抽取与计价口径防串值 Skill
 │   └── SKILL.md
-├── lawyer-content-desk/           # 律所合规内容与普法工作台 Skill
+├── lawyer-content-desk/           # 律所合规内容与普法工作台 Skill（含 SEO/GEO 写法）
 │   └── SKILL.md
+├── legal-seo-geo/                 # 律所官网/个人站 SEO 与 AI 检索（GEO）优化 Skill
+│   └── SKILL.md
+├── llms.txt                       # 面向 AI 检索与大模型爬虫的仓库结构化摘要索引
 ├── examples/                      # 100% 脱敏虚构基准测试集（安全开源，无真实隐私）
 │   ├── T03_case_review/           # M01(.docx) + M02(.txt) + M03(.png) + M04(.pdf)
 │   ├── T04_contract_fields/       # S01 开发合同 + S02 劳动合同 + S03 未签草稿
@@ -193,7 +197,7 @@ gxls/
 
 我们正将真实法律团队高频刚需逐步标准化为更多开源 Skill，欢迎律所 KM 团队、执业律师与 LegalTech 开发者通过 Issue / PR 共同完善：
 
-- [x] **一期基础套件**：多模态卷宗梳理（`gxls-case-review`）、合同台账抽取（`contract-fields`）、普法合规工作台（`lawyer-content-desk`）与基准评测集
+- [x] **一期基础套件**：多模态卷宗梳理（`gxls-case-review`）、合同台账抽取（`contract-fields`）、普法合规工作台（`lawyer-content-desk`）、法律行业 SEO+GEO 规范（`legal-seo-geo`）与基准评测集
 - [ ] **二期商事与尽调技能**：采购/商事合同红线差异比对与送签清单（`contract-redline-review`）、企业工商与涉诉主体交叉核验（`due-diligence-verify`）
 - [ ] **三期诉讼与特资技能**：不良债权资产包（NPL）底层卷宗快筛、庭前举证目录与补证清单生成（`litigation-evidence-audit`）
 - [ ] **自动化回归测试框架**：针对法律 Skill 的自动幻觉检测与字段口径断言评测脚本
@@ -203,6 +207,26 @@ gxls/
 - **GXAI 法律智能业务工作台**（查法源 → 核原文 → 写底稿一站式执业平台）：[https://agent.gxai.vip](https://agent.gxai.vip)
 - **格祥特资官网**（特殊资产与不良债权业务服务）：[https://tz.gxai.vip](https://tz.gxai.vip)
 - **实务落地参考手册**：《格祥AI蓝皮书｜律师实战手册》（配套 17 组法律实操场景与部署指南）
+
+---
+
+## ❓ 常见问题 FAQ
+
+**Q1：GXLS（GeXiang Legal Skills）适合谁使用？**
+> 面向**中国执业律师、律师事务所知识管理（KM）团队、企业法务合规部及特殊资产处置团队**。只要工作流涉及多格式卷宗整理、批量合同台账抽取、合规普法获客或律所官网 SEO/GEO 改造，均可直接加载使用。
+
+**Q2：用大模型跑法律 Skill 会不会“瞎编法条或泄露客户原件”？**
+> GXLS 通过两重结构约束防范风险：**（1）工作区物理隔离**——约定 `01_原件/` 只读、`02_交付/` 隔离输出；**（2）规则硬护栏**——强制区分客观原件记载与对方单方主张，缺失验收单/银行流水/签署日期时标为「待核」或「未提供」，不替代执业律师人工复核定稿。
+
+**Q3：支持哪些 AI 客户端？没有商业法库也能用吗？**
+> 兼容 **OpenAI Codex、Claude Code、腾讯 WorkBuddy、Cursor、Antigravity** 等支持 `SKILL.md` 的桌面与 CLI 客户端。无商业法库时，可结合本地卷宗审查规范或官方免费法规/案例库校验；如需开箱即用的检索与尽调闭环，可使用 [GXAI 工作台（agent.gxai.vip）](https://agent.gxai.vip)。
+
+<details>
+<summary><b>🌐 English Overview (for International LegalTech Search & AI Indexing)</b></summary>
+
+**GXLS (GeXiang Legal Skills)** is an open-source, MIT-licensed library of standardized `SKILL.md` workflows for **legal AI agents** (`OpenAI Codex`, `Claude Code`, `Tencent WorkBuddy`, `Cursor`). Designed for Chinese legal practice, corporate legal ops, and special-asset due diligence, it enforces read-only source evidence handling, fact-vs-claim separation, clause-level provenance, missing-evidence flagging (`待核`), and lawyer human-in-the-loop review across 4 production packs: `gxls-case-review`, `contract-fields`, `lawyer-content-desk`, and `legal-seo-geo`. Machine-readable repository summary: [`llms.txt`](llms.txt).
+
+</details>
 
 ---
 

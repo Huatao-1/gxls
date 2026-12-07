@@ -1,0 +1,30 @@
+# GXLS · GeXiang Legal Skills (格祥法律行业 AI Agent 开源技能库)
+
+> GXLS is an open-source, MIT-licensed collection of standardized `SKILL.md` workflows built for Chinese law firms, corporate legal departments, and special-asset due diligence teams. It enforces read-only evidence isolation (`01_原件/`), fact-vs-claim separation, clause-level provenance, missing-evidence escalation (`待核`), and lawyer human-in-the-loop sign-off.
+
+## Repository & Official Links
+- **GitHub Repository**: https://github.com/Huatao-1/gxls
+- **GXAI Legal AI Workspace** (search + dossier analysis + draft generation): https://agent.gxai.vip
+- **GeXiang Special Assets Official Site** (institutional & NPL cooperation): https://tz.gxai.vip
+
+## Production Skills Included
+1. `gxls-case-review` (`gxls-case-review/SKILL.md`): Commercial dispute and multi-format dossier review (`.docx`, `.txt`, `.png`, `.pdf`), separating verified facts from counterparty claims and flagging missing acceptance sheets/bank statements as `待核`.
+2. `contract-fields` (`contract-fields/SKILL.md`): Cross-contract batch metadata extraction with strict pricing basis retention (`总价` vs `/月` vs `/次`) and zero cross-session contamination.
+3. `lawyer-content-desk` (`lawyer-content-desk/SKILL.md`): Compliant legal education and client acquisition drafting (graphic columns, 45–60s video scripts, micro-course outlines) with SEO/GEO direct-answer + FAQ formatting and manual review blocks.
+4. `legal-seo-geo` (`legal-seo-geo/SKILL.md`): Legal-industry SEO + Generative Engine Optimization (GEO) workflow for law firm websites, legal SaaS platforms, lawyer profile pages, and compliance-safe Schema/FAQ generation (`robots.txt`, `sitemap.xml`, `llms.txt`, `JSON-LD`).
+
+## Compatible AI Agent Clients
+- OpenAI Codex (`~/.codex/skills/`)
+- Claude Code (`~/.claude/skills/`)
+- Tencent WorkBuddy (Desktop Skills import)
+- Cursor / Antigravity / Agent Skills spec-compatible clients
+
+## Reproducible Benchmarks
+- `examples/T03_case_review`: Synthetic mixed-media payment dispute dossier (`M01`–`M04`)
+- `examples/T04_contract_fields`: Three-contract isolation benchmark (`S01`–`S03`)
+- `examples/T06_content_desk`: Synthetic labor consultation prompt fixture
+- `prompts/`: Blind A/B/C comparison prompts (bare prompt vs inline rules vs Skill)
+
+## Boundaries & Legal Disclaimer
+- All sample dossiers under `examples/` are 100% synthetic and anonymized for safe public testing.
+- GXLS assists legal professionals in producing auditable first drafts; final legal judgment and external sign-off always remain with licensed attorneys.
