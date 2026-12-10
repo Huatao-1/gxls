@@ -13,6 +13,11 @@
 3. `lawyer-content-desk` (`lawyer-content-desk/SKILL.md`): Compliant legal education and client acquisition drafting (graphic columns, 45–60s video scripts, micro-course outlines) with SEO/GEO direct-answer + FAQ formatting and manual review blocks.
 4. `legal-seo-geo` (`legal-seo-geo/SKILL.md`): Legal-industry SEO + Generative Engine Optimization (GEO) workflow for law firm websites, legal SaaS platforms, lawyer profile pages, and compliance-safe Schema/FAQ generation (`robots.txt`, `sitemap.xml`, `llms.txt`, `JSON-LD`).
 
+## Classroom Workflows
+- `purchase-draft`: Template-based procurement draft and open-issues checklist.
+- `company-due-diligence`: Entity disambiguation and source-linked verification.
+- See COURSE.md for the classroom materials and workflow map.
+
 ## Compatible AI Agent Clients
 - OpenAI Codex (`~/.codex/skills/`)
 - Claude Code (`~/.claude/skills/`)
